@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Manu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            margin: 0; padding: 0; 
+            background: #020205 radial-gradient(circle at center, #1a1b3a 0%, #020205 100%) fixed; 
+            color: white; 
+            font-family: 'Quicksand', sans-serif; 
+            overflow-x: hidden;
+        }
+        
+        #canvas-stars { position: fixed; top: 0; left: 0; z-index: 1; pointer-events: none; }
+        .content { position: relative; z-index: 10; }
+
+        .section { 
+            min-height: 100vh; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            padding: 40px 25px; 
+            text-align: center; 
+            box-sizing: border-box; 
+            contain: paint;
+        }
+        
+        h1 { font-family: 'Dancing Script', cursive; font-size: 2.5rem; color: #ffebf0; text-shadow: 0 0 15px rgba(255, 192, 208, 0.6); }
+        p { font-size: 1.2rem; line-height: 1.7; max-width: 90%; color: #f0f0f0; }
+        .highlight { color: #ffc0d0; font-weight: bold; }
+        
+        .audio-wrapper { 
+            background: rgba(255, 255, 255, 0.1); 
+            padding: 15px; border-radius: 50px; 
+            border: 1px solid rgba(255, 192, 208, 0.3); 
+            backdrop-filter: blur(10px); 
+            margin-bottom: 20px; 
+        }
+        audio { height: 35px; width: 250px; }
+
+        .reveal { 
+            view-timeline-name: --revealing;
+            animation: linear reveal-anim both;
+            animation-timeline: --revealing;
+            animation-range: entry 15% cover 35%;
+        }
+
+        @keyframes reveal-anim {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        .divider { width: 50px; height: 1px; background: #ffc0d0; margin: 25px auto; opacity: 0.5; }
+        .heart { font-size: 4rem; color: #ffc0d0; display: block; margin: 20px auto; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    </style>
+</head>
+<body>
+    <canvas id="canvas-stars"></canvas>
+    <div class="content">
+        <div class="section">
+            <h1 class="reveal">Para a Manuzinha...</h1>
+            
+            <div class="audio-wrapper reveal" style="border-color: #ffebf0;">
+                <p style="font-size: 0.8rem; margin-bottom: 8px; color: #ffebf0;">Escute este primeiro:</p>
+                <audio controls><source src="introducao.mp3" type="audio/mpeg"></audio>
+            </div>
+
+            <div class="audio-wrapper reveal">
+                <p style="font-size: 0.8rem; margin-bottom: 8px;">Agora dê o play na música e role:</p>
+                <audio controls><source src="musica.mp3" type="audio/mpeg"></audio>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="reveal">
+                <p>Depois que meu <span class="highlight">pai morreu</span>, fiquei quase 1 ano procurando algum sentido na minha vida...</p>
+                <div class="divider"></div>
+                <p>Mas depois que o destino me fez conhecer você, eu encontrei <span class="highlight">todos os sentidos</span> em você, Manu.</p>
+                <p style="font-style: italic; margin-top: 20px; font-size: 1.1rem; opacity: 0.9;">Já passamos por tanta coisa juntos, e se eu pudesse voltar atrás, escolheria conhecer você mil vezes, exatamente no mesmo momento.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <p class="reveal">É uma sensação tão boa quando vejo que você está feliz, quando ri de algo que eu falei...</p>
+            <p class="reveal">Ou até mesmo quando você conta os seus <span class="highlight">sonhos malucos</span>. É sério, todo dia que você conta um sonho seu me dá mais vontade de ter essa sua criatividade.</p>
+            <p class="reveal">Até quando você fica brava comigo na call e a gente começa a discutir kkkk... eu percebo o quanto você é especial.</p>
+        </div>
+
+        <div class="section">
+            <p class="reveal">Sou muito grato por cada momento, como você me apresentando <span class="highlight">Epic: The Musical</span>, ou você tirando cartas pra gente kkkk...</p>
+            <p class="reveal">Até quando me chamou de <span class="highlight">boboca</span>. Cada detalhe desse eu vou guardar no meu coração para sempre.</p>
+        </div>
+
+        <div class="section">
+            <p class="reveal">Eu sei que nem sempre acertei. Peço todas as desculpas possíveis por qualquer coisa que você não tenha gostado.</p>
+        </div>
+
+        <div class="section">
+            <p class="reveal">Nos dias em que você se sentir mal, Manu, se sentir sozinha ou se alguém te machucar...</p>
+            <p class="reveal">Saiba que eu <span class="highlight">estou sempre aqui por você</span>. Estou aqui para cuidar de você e te apoiar sempre.</p>
+        </div>
+
+        <div class="section">
+            <p class="reveal">Do fundo do meu coração, muito obrigado por me fazer um garoto <span class="highlight">mais feliz e alegre</span>. Alguém que ri mais e que aprendeu coisas que nunca imaginou.</p>
+        </div>
+
+        <div class="section">
+            <p class="reveal">Obrigado por estar sempre comigo, por ser minha amiga e minha melhor amiga.</p>
+            <h1 class="reveal" style="font-size: 3rem; color: #ffc0d0;">Manu, eu te amo.</h1>
+            <p class="reveal" style="font-style: italic; margin-top: -10px;">Muito mais do que você possa imaginar.</p>
+            <div class="reveal"><span class="heart">❤</span></div>
+        </div>
+
+        <div class="section">
+            <h1 class="reveal" style="font-size: 3rem;">Feliz Aniversário!</h1>
+            <p class="reveal">23 de Março • Guardada no coração.</p>
+        </div>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('canvas-stars');
+        const ctx = canvas.getContext('2d');
+        function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        window.addEventListener('resize', resize);
+        resize();
+        const stars = [];
+        for(let i=0; i<80; i++) { stars.push({ x: Math.random()*canvas.width, y: Math.random()*canvas.height, size: Math.random()*2, speed: Math.random()*0.5 }); }
+        function draw() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = "white";
+            stars.forEach(s => {
+                ctx.beginPath(); ctx.arc(s.x, s.y, s.size, 0, Math.PI*2); ctx.fill();
+                s.y -= s.speed; if(s.y < 0) s.y = canvas.height;
+            });
+            requestAnimationFrame(draw);
+        }
+        draw();
+    </script>
+</body>
+</html>
